@@ -1,0 +1,29 @@
+{
+  "name": "uptime-monitor",
+  "version": "1.0.0",
+  "description": "Pulso: monitora sites, APIs e portas (HTTP com status e palavra esperados, TCP), abre incidentes só depois de falhas confirmadas, avisa por webhook (Discord, Slack ou JSON), avisa quando o certificado TLS vai vencer e publica uma página de status com 90 dias de disponibilidade. Node.js e SQLite, sem dependências de produção.",
+  "type": "module",
+  "private": true,
+  "author": "NullVulp",
+  "license": "MIT",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "demo": "node scripts/demo.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@fontsource/manrope": "^5.3.2",
+    "@fontsource/martian-mono": "^5.3.1"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

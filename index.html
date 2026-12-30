@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Pulso: monitor de disponibilidade de sites, APIs e portas, com incidentes, avisos e página de status." />
+    <meta name="theme-color" content="#0c2a20" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Pulso — monitor de disponibilidade</title>
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="#/"><svg class="brand__mark" viewBox="0 0 40 20" aria-hidden="true"><path d="M1 11h9l3-8 5 15 4-11 2 4h15" /></svg>Pulso</a>
+      <nav class="nav" aria-label="Seções">
+        <a href="#/" data-page="lista">Monitores</a>
+        <a href="#/incidentes" data-page="incidentes">Incidentes</a>
+        <a href="#/configuracoes" data-page="configuracoes">Configurações</a>
+      </nav>
+      <a class="top__status" href="/status.html" target="_blank" rel="noopener">Página de status ↗</a>
+    </header>
+    <main id="main" class="main"></main>
+    <dialog class="dialog" id="dialog"></dialog>
+    <div class="toast" id="toast" role="status" hidden></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
