@@ -2,7 +2,7 @@
 
 # Pulso — monitor de disponibilidade
 
-[![Testes](https://github.com/NullVulp/uptime-monitor/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/uptime-monitor/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/uptime-monitor/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/uptime-monitor/actions/workflows/testes.yml)
 
 Monitora sites, APIs e portas e avisa quando algo cai. Para HTTP/HTTPS, confere o status esperado, uma palavra que deve (ou não) aparecer na página e o certificado TLS. Para TCP, testa banco de dados, SMTP ou SSH.
 
@@ -218,9 +218,9 @@ As capturas são do `npm run demo`: sites fictícios locais e histórico montado
 
 Três monitores que olham para coisas diferentes:
 
-- [#18 Monitor de servidores](https://github.com/NullVulp/server-monitor): a máquina: CPU, memória, disco, rede e processos do servidor, ao vivo.
+- [#18 Monitor de servidores](https://github.com/CodeWhispering/server-monitor): a máquina: CPU, memória, disco, rede e processos do servidor, ao vivo.
 - **#45 Monitor de disponibilidade de sites (este):** o site visto de fora: disponibilidade, incidentes confirmados e página de status pública.
-- [#95 Métricas de aplicações em tempo real](https://github.com/NullVulp/realtime-metrics-dashboard): a aplicação por dentro: métricas enviadas pelo código, percentis de tempo e alertas.
+- [#95 Métricas de aplicações em tempo real](https://github.com/CodeWhispering/realtime-metrics-dashboard): a aplicação por dentro: métricas enviadas pelo código, percentis de tempo e alertas.
 
 ## Licença
 

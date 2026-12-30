@@ -4,7 +4,7 @@
   "description": "Pulso: monitora sites, APIs e portas (HTTP com status e palavra esperados, TCP), abre incidentes só depois de falhas confirmadas, avisa por webhook (Discord, Slack ou JSON), avisa quando o certificado TLS vai vencer e publica uma página de status com 90 dias de disponibilidade. Node.js e SQLite, sem dependências de produção.",
   "type": "module",
   "private": true,
-  "author": "NullVulp",
+  "author": "CodeWhispering",
   "license": "MIT",
   "scripts": {
     "dev": "node scripts/dev.js",
